@@ -15,10 +15,11 @@
 
     body {
       font-family: Georgia, serif;
-      background: #173d2b;
-      color: white;
+      background: #F7F0E3;
+      color: #31533D;
     }
 
+    /* PORTADA PRINCIPAL */
     .portada {
       min-height: 100vh;
       display: flex;
@@ -27,21 +28,21 @@
       justify-content: center;
       text-align: center;
       padding: 35px 20px;
+
       background:
-        linear-gradient(rgba(20, 12, 8, 0.30),
-                        rgba(20, 12, 8, 0.48)),
+        linear-gradient(rgba(20, 12, 8, 0.30), rgba(20, 12, 8, 0.48)),
         url("Portada%20Navidad.png") center center / cover no-repeat;
     }
 
     .decoracion {
-      color: #e9c77c;
+      color: #E9C77C;
       font-size: 22px;
       letter-spacing: 10px;
       margin-bottom: 25px;
     }
 
     .subtitulo {
-      color: #f0d69b;
+      color: #F0D69B;
       letter-spacing: 5px;
       font-size: 13px;
       margin-bottom: 18px;
@@ -54,7 +55,7 @@
     }
 
     h1 span {
-      color: #f2d28a;
+      color: #F2D28A;
     }
 
     .mensaje {
@@ -68,38 +69,47 @@
     .boton {
       display: inline-block;
       padding: 16px 42px;
-      border: 2px solid #e5c078;
+      border: 2px solid #E5C078;
       border-radius: 40px;
-      background: #a91f2c;
+      background: #A91F2C;
       color: white;
       font-size: 18px;
       text-decoration: none;
-      transition: 0.3s;
+      transition: .3s;
     }
 
     .boton:hover {
-      background: #c5323e;
+      background: #C5323E;
       transform: translateY(-3px);
     }
 
     footer {
       margin-top: 45px;
-      color: #f2dba9;
+      color: #F2DBA9;
       font-size: 13px;
       letter-spacing: 2px;
     }
 
+    /* SECCIÓN DE BIENVENIDA */
     .bienvenida {
-      padding: 65px 22px;
+      padding: 75px 22px;
       text-align: center;
-      background: #173d2b;
-      color: #fff5df;
+      background: #F7F0E3;
+      color: #31533D;
     }
 
     .bienvenida h2 {
       font-size: clamp(28px, 5vw, 38px);
-      color: #e8cb8c;
-      margin-bottom: 24px;
+      color: #31533D;
+      margin-bottom: 28px;
+      font-weight: normal;
+    }
+
+    .detalle-dorado {
+      color: #C5A46A;
+      font-size: 23px;
+      letter-spacing: 8px;
+      margin-bottom: 25px;
     }
 
     .bienvenida p {
@@ -111,7 +121,7 @@
 
     .cierre {
       margin-top: 25px !important;
-      color: #e8cb8c;
+      color: #A77D3E;
       font-style: italic;
     }
 
@@ -121,15 +131,11 @@
 <body>
 
   <main class="portada">
-
     <div class="decoracion">✦ ✧ ✦ ✧ ✦</div>
 
     <p class="subtitulo">UNA NAVIDAD ESPECIAL · 2026</p>
 
-    <h1>
-      Navidad en<br>
-      <span>Familia</span>
-    </h1>
+    <h1>Navidad en<br><span>Familia</span></h1>
 
     <p class="mensaje">
       Un espacio especial para compartir deseos,
@@ -141,28 +147,27 @@
       Entrar a nuestra Navidad ✨
     </a>
 
-    <footer>
-      HECHO CON AMOR PARA NUESTRA FAMILIA
-    </footer>
-
+    <footer>HECHO CON AMOR PARA NUESTRA FAMILIA</footer>
   </main>
 
   <section class="bienvenida" id="bienvenida">
 
+    <div class="detalle-dorado">✧ ❦ ✧</div>
+
     <h2>¡Bienvenidos a nuestra Navidad!</h2>
 
     <p>
-      Que esta Navidad nos regale la alegría de volver
-      a encontrarnos, compartir momentos especiales
+      Esta Navidad nos regala una hermosa oportunidad para
+      volver a encontrarnos, compartir momentos especiales
       y crear nuevos recuerdos.
       <br><br>
-      Que nos encuentre con el corazón dispuesto a compartir,
-      con respeto, comprensión y cariño, disfrutando de la
-      dicha de estar juntos y de las personas que amamos.
+      Con el corazón dispuesto a compartir, celebremos este
+      encuentro con respeto, comprensión y cariño, disfrutando
+      de la dicha de estar juntos y de las personas que amamos.
     </p>
 
     <p class="cierre">
-      Que esta Navidad sea un recuerdo bonito para todos.
+      Hagamos de esta Navidad un recuerdo bonito para todos.
     </p>
 
   </section>
