@@ -28,8 +28,8 @@
       text-align: center;
       padding: 35px 20px;
       background:
-        linear-gradient(rgba(20, 12, 8, 0.38),
-                        rgba(20, 12, 8, 0.55)),
+        linear-gradient(rgba(20, 12, 8, 0.30),
+                        rgba(20, 12, 8, 0.48)),
         url("Portada%20Navidad.png") center center / cover no-repeat;
     }
 
@@ -90,21 +90,29 @@
     }
 
     .bienvenida {
-      padding: 75px 20px;
+      padding: 65px 22px;
       text-align: center;
-      background: #f8f1e5;
-      color: #294536;
+      background: #173d2b;
+      color: #fff5df;
     }
 
     .bienvenida h2 {
-      font-size: 34px;
-      margin-bottom: 18px;
+      font-size: clamp(28px, 5vw, 38px);
+      color: #e8cb8c;
+      margin-bottom: 24px;
     }
 
     .bienvenida p {
-      max-width: 550px;
+      max-width: 700px;
       margin: auto;
-      line-height: 1.8;
+      font-size: 17px;
+      line-height: 1.9;
+    }
+
+    .cierre {
+      margin-top: 25px !important;
+      color: #e8cb8c;
+      font-style: italic;
     }
 
   </style>
@@ -140,12 +148,23 @@
   </main>
 
   <section class="bienvenida" id="bienvenida">
+
     <h2>¡Bienvenidos a nuestra Navidad!</h2>
+
     <p>
-      Este año queremos compartir algo especial:
-      nuestros deseos, nuestras ilusiones y la alegría
-      de celebrar juntos una Navidad más.
+      Que esta Navidad nos regale la alegría de volver
+      a encontrarnos, compartir momentos especiales
+      y crear nuevos recuerdos.
+      <br><br>
+      Que nos encuentre con el corazón dispuesto a compartir,
+      con respeto, comprensión y cariño, disfrutando de la
+      dicha de estar juntos y de las personas que amamos.
     </p>
+
+    <p class="cierre">
+      Que esta Navidad sea un recuerdo bonito para todos.
+    </p>
+
   </section>
 
 </body>
